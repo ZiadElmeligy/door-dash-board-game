@@ -84,7 +84,7 @@ cards.csv, cells.csv, monsters.csv   # game data
 
 ## 👤 Author
 **Ziad Elmeligy** · CS student at the German International University (GIU)
-[GitHub]((https://github.com/ZiadElmeligy)) · [LinkedIn](https://linkedin.com/in/Ziad-M-Elmeligy)
+[GitHub](https://github.com/ZiadElmeligy) · [LinkedIn](https://linkedin.com/in/Ziad-M-Elmeligy)
 
 ## 📄 License
 MIT
